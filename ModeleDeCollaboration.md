@@ -4,7 +4,7 @@
 * est résumé dans le [diagramme](ModeleDeCollaboration#Diagrammes)
 
 ## Utilisateur
-Un Utilisateur a un et un seul [Role](./#Role).
+Un Utilisateur a un et un seul [Role](#Role).
 Et des [Publications](ModeleDeDonnees#Publication)
 Et des [Roles](ModeleDeCollaboration#Role)
 
