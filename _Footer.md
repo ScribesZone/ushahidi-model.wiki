@@ -1,3 +1,3 @@
-[Utilisateur](ModeleDeCollaboration#Rôle) 
+[Utilisateur](ModeleDeCollaboration#Utilisateur) 
 [Rôle](ModeleDeCollaboration#Rôle)
 [Publication](ModeleDeDonnees#Publication)
