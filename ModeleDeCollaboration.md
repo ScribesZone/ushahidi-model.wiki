@@ -28,3 +28,6 @@ Exemple [Publication](ModeleDeDonnees#Publication)
 
 ![diagramme](images/diagrams/DataModel.png)
 [Voir en grand](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/DataModel.png)
+
+
+[![Image](images/diagrams/DataModel.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/DataModel.png)
