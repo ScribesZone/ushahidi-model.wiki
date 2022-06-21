@@ -1,2 +1,2 @@
-[Modèle de données](ModeleDeDonnees)
-[Modèle de collaboration](ModeleDeCollaboration)
+* [Modèle de données](ModeleDeDonnees)
+* [Modèle de collaboration](ModeleDeCollaboration)
