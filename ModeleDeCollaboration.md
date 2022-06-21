@@ -27,4 +27,4 @@ Exemple [Publication](ModeleDeDonnees#Publication)
 # Diagrammes
 
 ![diagramme](images/diagrams/DataModel.png)
-V
+[Voir en grand](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/DataModel.png)
