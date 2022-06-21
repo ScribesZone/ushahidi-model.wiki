@@ -5,7 +5,7 @@ Une image ![test](images/i1.png)
 
 ## Enquête
 
-Collection de [Publication](Publication). Structure de [Champs](Champ)
+Collection de [Publication](./Publication). Structure de [Champs](./Champ)
 
 ## Publication
 
