@@ -3,7 +3,7 @@
 `TODO: expliquer le diagramme de classes.`
 
 
-[![Image](images/diagrams/ModèleDeCollaboration_ModèleDeClasses.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeCollaboration_ModèleDeClasses.png)
+[![Image](images/diagrams/ModèleDeCollaboration.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeCollaboration.png)
 
 ___
 ### Internaute
