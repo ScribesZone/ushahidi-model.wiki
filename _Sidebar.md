@@ -32,15 +32,19 @@
 
 # [ModèleDInterface](ModèleDInterface)
 
-* [Interface_](ModèleDInterface#Interface)
+* [InterfaceUtilisateur__](ModèleDInterface#InterfaceUtilisateur_)
 * [VueCarte_](ModèleDInterface#VueCarte)
 * [Point_](ModèleDInterface#Point)
-* [PanneauGaucheDeCarte_](ModèleDInterface#PanneauGaucheDeCarte)
 * [ModeCarte_](ModèleDInterface#ModeCarte)
 * [ModeCarteGénérale_](ModèleDInterface#ModeCarteGénérale)
 * [ModeCarteDeCollection_](ModèleDInterface#ModeCarteDeCollection)
-* [ModeCarteDeRechercheSauvergardée_](ModèleDInterface#ModeCarteDeRechercheSauvergardée)
+* [ModeCarteDeRechercheSauvegardée_](ModèleDInterface#ModeCarteDeRechercheSauvegardée)
 * [VueDonnées_](ModèleDInterface#VueDonnées)
+* [PublicationRésumée_](ModèleDInterface#PublicationRésumée)
+* [PublicationDétaillée_](ModèleDInterface#PublicationDétaillée)
+* [MétadonnéesDePublication__](ModèleDInterface#MétadonnéesDePublication_)
+* [VueActivités_](ModèleDInterface#VueActivités)
+* [FormulairesDeSoumissions__](ModèleDInterface#FormulairesDeSoumissions_)
 * [Filtrage_](ModèleDInterface#Filtrage)
 * [FiltrageParEnquêtes_](ModèleDInterface#FiltrageParEnquêtes)
 * [FiltrageParSources_](ModèleDInterface#FiltrageParSources)
@@ -48,13 +52,13 @@
 * [FiltrageParContenu_](ModèleDInterface#FiltrageParContenu)
 * [FiltrageParPériode_](ModèleDInterface#FiltrageParPériode)
 * [RechercheSauvegardée_](ModèleDInterface#RechercheSauvegardée)
-* [VueActivités_](ModèleDInterface#VueActivités)
 # [Introduction](Home)
 
 
 
 # [ModèleDeCollaboration](ModèleDeCollaboration)
 
+* [Internaute_](ModèleDeCollaboration#Internaute)
 * [Utilisateur_](ModèleDeCollaboration#Utilisateur)
 * [Rôle_](ModèleDeCollaboration#Rôle)
 * [Notification_](ModèleDeCollaboration#Notification)

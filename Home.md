@@ -6,6 +6,8 @@ Bienvenue sur le glossaire d'Ushahidi_ par les modèles.
 
 Ce glossaire interactif présente les différents les différents concepts présents dans la PlateformeUshahidi_. Les mots commençant par une Majuscule et se terminant par un _ (par exemple `Publication_`) correspondent à un terme du glossaire. Pour des raisons techniques les pluriels sont notés pas un _s en fin (par exemple `Publication_s`). Les diagrammes sont des diagrammes [uml](https://fr.wikipedia.org/wiki/Diagramme_de_classes). Ils mériteraient d'être paraphrasés mais cela n'a pas été possible par manque de temps.
 
+Les termes du glossaire sont triès par ordre alphabétique en bas de page.
+
 ## Domaines thémathiques
 
 Le glossaire est décomposé en différents domaines thématiques plus où moins orthogonaux. La structure par domaine est affichées dans le panneau gauche.
