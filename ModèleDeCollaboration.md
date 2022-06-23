@@ -2,7 +2,7 @@
 
 `TODO: expliquer le diagramme de classes.`
 
-[![Image](images/diagrams/ModèleDeCollaboration.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeCollaboration.png)
+[![Image](images/diagrams/Collaboration.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/Collaboration.png)
 
 [![Image](images/ui/VueCarte_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/VueCarte_.png)
 
