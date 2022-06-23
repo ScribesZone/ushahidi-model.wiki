@@ -1,6 +1,7 @@
 Interface Homme-Machine
 =======================
 
+___
 ### Interface
 
 Interface web se décomposant en 3 vues: la VueCarte_, la VueDonnées_,
@@ -10,6 +11,7 @@ D'un point de vue interface il s'agit d'une carte
     [[doc]()XXX]
     [[exemple](https://globalpause.ushahidi.io)]
 
+___
 ### VueCarte
 
 * en: MapView
@@ -25,6 +27,7 @@ accessibles au click.
 
 [![Image](images/ui/VueCarte_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/VueCarte_.png)
 
+___
 ### Point
 
 Représentation graphique d'une Publication_ dans la VueCarte_.
@@ -33,6 +36,7 @@ si ce n'est la couleur du Point_ qui est déterminée par l'Enquête
 associée à la Publication_ représentant le Point_. La légende des
 couleurs est affichée dans le FiltrageEnquete_.
 
+___
 ### PanneauGaucheDeCarte (en:MapLeftPlanel)
 
 A gauche de la carte dans la VueCarte_. Contient :
@@ -41,6 +45,7 @@ A gauche de la carte dans la VueCarte_. Contient :
 * (3) le FiltrageDesSources_
 * (4) le choix de la langue
 
+___
 ### ModeCarte
 
 [![Image](images/ui/ModeCarte_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/ModeCarte_.png)
@@ -73,7 +78,7 @@ les Publications_ correspondantes sont prise en compte.
 Le logo "RechercheSauvegardée_" [image] est affiché suivi du Titre 
 de la recherche Sauvegardée. 
 
-
+___
 ### VueDonnees
 
 * **en**: DataView
