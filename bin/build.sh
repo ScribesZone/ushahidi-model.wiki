@@ -31,7 +31,7 @@ function create_term_in_package() {
 
 function create_sidebar() {
     echo "Création de $SIDEBAR"
-    cat $SIDEBAR_PRELUDE >> $SIDEBAR
+    cat $SIDEBAR_PRELUDE > $SIDEBAR
     create_term_in_package Contexte
     create_term_in_package ModèleDeDonnées
     create_term_in_package ModèleDInterface
