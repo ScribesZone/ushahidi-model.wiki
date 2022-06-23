@@ -2,7 +2,7 @@
 
 `TODO: expliquer le diagramme de classes.`
 
-[![Image](images/diagrams/ModèleDeDonnèes_ModèleDeClasses.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeDonnèes_ModèleDeClasses.pngg)
+[![Image](images/diagrams/Donnees)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/Donnees.png)
 
 
 
@@ -69,10 +69,9 @@ ___
 * `**en**: Category`
 * **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.5-categories)
 
-Etiquettes ("tags") pouvant être associées à une Publication_, soit par
-un Internaute_ soit par un Utilisateur_ avec un rôle spécifique (TODO: à vérifier).
-Les Catégorie_s sont hiérarchiques. Par exemple le doc: Categories are a way of grouping your posts based on their content within a Survey.
-add certain categories to some surveys, but not others.
+Etiquettes ("tags") pouvant être associées à une Publication_, soit par un Internaute_ soit par un Utilisateur_ avec un rôle spécifique (TODO: à vérifier). Les Catégorie_s sont hiérarchiques. Plusieures Catégorie_s peuvent être associées à un même article.
+
+* *NOTE: Le système de Catégorie_s est intéressant d'un point de vue modèle de données mais l'interface ne permet pas d'exploiter de manière très utile cette fonctionalité. Tout d'abord il n'est pas possible de naviguer de Publication_s en Pubication_s car les noms de Catégorie_s ne sont pas cliquable dans les PublicationDétaillée_s ou PublicationRésumée_s. Par ailleurs le FiltrageParCatégories_ n'est pas très visible. Il se trouve uniquement dans le FormulaireDeFiltrage_.*
 
 ___
 ### Collection
@@ -81,6 +80,12 @@ ___
 * **en**: Collection
 * **url vue carte**: https://cartong-test1.ushahidi.io/collections/18/map
 * **url vue données**: https://cartong-test1.ushahidi.io/collections/18/data
+
+Ensemble potentiellement hétérogène de Publications_. Les collections sont créées à la "main". Un Utilisateur_ autorisé peut créer de nouvelles collections et y ajouter, selon ses propres critères, les Publication_s de son choix. Une Publication_ peut appartenir à un nombre quelconque de Collection.
+
+Une Collection a un titre et une description. Lors du choix d'une Collection seul le titre est affiché.
+
+* *NOTE: Les collections permettent de réaliser le FiltrageParCollection_ ainsi que le ModeCarteParCollection_ .*
 
 
 ___
