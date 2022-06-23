@@ -1,3 +1,13 @@
+___
+### Enquête
+___
+
+* **en**: Survey
+* **synonyme**: Sondage
+* **doc**:[voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys)
+
+
+
 ## VueCarte_ 
 * **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/5.-modes-for-visualizing-and-managing-data-on-your-deployment/5.1-map-mode)
 * **en**: MapView

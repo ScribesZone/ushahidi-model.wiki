@@ -1,5 +1,6 @@
-Interface Homme-Machine
-=======================
+**Ce site est en cours de construction !**
+
+Cette page décrit les éléments essentiels de l'InterfaceUtilisateur_.'
 
 ___
 ### InterfaceUtilisateur_
@@ -9,14 +10,14 @@ Interface web se décomposant en 4 vues :
 * (1) la VueCarte_, 
 * (2) la VueDonnées_, 
 * (3) la VueActivités_,
-* (4) la VueAdmin_ (pour les administrateurs). 
+* (4) la VueAdmin_ (pour les administrateurs),
 
 ainsi que de deux types de formulaires principaux :
 
 * (5) le FormulaireDeFiltrage_,
 * (6) les FormulairesDeSoumissions_.
 
-L'image ci-dessous montre chaque élements. La VueAdmin_ n'est pas détaillée.
+L'image ci-dessous montre chaque élément. La VueAdmin_ n'est pas détaillée.
 
 [![Image](images/ui/InterfaceUtilisateur_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/InterfaceUtilisateur_.png)
 
@@ -24,9 +25,9 @@ ___
 ### VueCarte
 ___
 
-* **url**: https://cartong-test1.ushahidi.io/views/map
+* **exemple d'url**: https://globalpause.ushahidi.io/views/map
 
-Vue utilisateur principale. Voir l'image ci-dessous. Le PanneauGaucheDeCarte_ est le principal élément d'interaction pour l'utilisateur.
+Vue Internaute_ principale. Voir l'image ci-dessous. Le PanneauGaucheDeCarte_ est le principal élément d'interaction pour l'Internaute_.
 
 La ZoneCarte_ montre des Points_ sur un fond de carte OSM (quelques paramètres pour le choix du fond de carte dans `> Paramètres > Général`.). Des "clusters" sont créés si plusieurs Point_s sont une même zone géographique. Plusieurs points exactement au même endroit sont présentés en étoile : tous les points sont toujours accessibles au click.
 
@@ -52,7 +53,7 @@ Mode d'affichage de la carte en cours dans la VueCarte_. Ce mode détermine l'en
 * ModeCarteDeCollection_, 
 * ModeCarteDeRechercheSauvegardée_.
 
-La notion de mode n'est pas très explicite, ni dans la documentation ushahidi, ni dans l'interface. Il n'est pas très facile pour un utilisateur de reconnaître dans quel mode se trouve l'interface à un moment donné. L'image ci-dessous montre comment reconnaitre les trois ModeCarte_s.
+*NOTE : La notion de mode n'est pas très explicite, ni dans la documentation ushahidi, ni dans l'interface. Il n'est pas très facile pour un utilisateur de reconnaître dans quel mode se trouve l'interface à un moment donné. L'image ci-dessous montre comment reconnaitre les trois ModeCarte_s.*
 
 [![Image](images/ui/ModeCarte_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/ModeCarte_.png)
 
@@ -60,6 +61,7 @@ ____
 #### ModeCarteGénérale
 
 * **cas général**: ModeCarte_
+* **exemple**: * **exemple**: https://globalpause.ushahidi.io/
 
 ModeCarte_ par défaut. Dans ce ModeCarte_ c'est l'ensemble des Publications_ qui sont affichées (après Filtrage_). C'est le mode par défaut. La partie haute du panneau gauche affiche la Description_ générale associée au Déploiement_.
 
@@ -76,7 +78,9 @@ ____
 
 * **cas général**: ModeCarte_
 
-ModeCarte_ affiché lorsqu'une RechercheSauvegardée_ est sélectionnée. Seules les Publication_ correspondantes sont prise en compte. Le logo "RechercheSauvegardée_" est affiché suivi du Titre de la recherche Sauvegardée. Un bouton permet de revenir au ModeCarteGénérale_.
+ModeCarte_ affiché lorsqu'une RechercheSauvegardée_ est sélectionnée. Seules les Publication_s correspondantes sont prise en compte. Le logo "RechercheSauvegardée_" est affiché suivi du Titre de la recherche Sauvegardée. Un bouton permet de revenir au ModeCarteGénérale_.
+
+*NOTE : Les RechercheSauvegardée_s ne sont pas disponibles pour les Internautes via l'interface. Elles n'apparaissent pas dans le FormulaireDeFiltrage_ (TODO: à vérifier). Par contre les URLs directes https://cartong-test1.ushahidi.io/savedsearches/15/map sont disponibles, mais une fois de plus pas via l'interface, sauf à ouvrir une nouvelle fenêtre car les liens s'ouvrent dans des fenêtres différentes.*
 
 ___
 ### VueDonnées
@@ -140,96 +144,175 @@ Trois diagrammes sont montrées :
 
 
 ___
+### VueAdmin_
+___
+
+Vue d'administration constitué grossièrement d'une page par entité dans le ModèleDeDonnées. Cette vue est accéssible à partir du bouton `Paramètres` disponible uniquement pour les Utilisateur_s muni du Rôle_ suffisant.
+
+[![Image](images/ui/VueAdmin_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/VueAdmin_.png)
+
+___
 ### FormulairesDeSoumissions_
 ___
 
-Un Internaute_ ou un Utilisateur_ peut 
+Un Internaute_ ou un Utilisateur_ peut soumettre une Publication_ en répondant à une Enquête_. Pour cela il suffit de cliquer sur l'icône (+) en jaune visible dans la VueCarte_ ou VueDonnées_. La liste des Enquêtes auxquels peut répondre la personne est ensuite affichée, suivie d'un ForumlairesDeSoumissions_ (voir l'image ci-dessous).
+
+
+[![Image](images/ui/FormulairesDeSoumission_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FormulairesDeSoumission_.png)
+
+* *NOTE 1 : L'icône n'apparaît que si l'Internaute dispose de droits suffisants sur au moins une enquête. Si toutes les Enquêtes sont restreintes à certains rôles l'affichage du bouton ne se fait pas. Il est ainsi possible d'interdire la création de publication à certains utilisateurs seulement.*
+
+* *NOTE 2 : L'ergonomie des FormulairesDeSoumissions_ est particulièrement soignée et il est plutôt facile de rentrer les données voulues par la personne même pour des Champs_ comme lies les Champ 
+
 
 ___
 ### Filtrage
 ___
 
-Mécanisme permettant de "filtrer" l'ensemble des Publication_s à
-afficher dans la VueCarte_ et la VueDonnées_. Conceptuellement différents
-critères de filtrage_ existent et exploitent pleinement le ModèleDeDonnées_
-d'Ushahidi. Au niveau de l'interface ces critères ne sont pas 
-nécessairement disponibles sous la même forme. 
+Mécanisme permettant de "filtrer" l'ensemble des Publication_s à afficher dans la VueCarte_ et la VueDonnées_. Conceptuellement différents critères de filtrage_ existent et exploitent pleinement le ModèleDeDonnées_ d'Ushahidi. Au niveau de l'interface ces critères ne sont pas nécessairement disponibles sous la même forme. 
 
 * FiltrageParEnquêtes_,
 * FiltrageParCatégories_, 
-* FiltrageParSource_, 
+* FiltrageParSources_, 
 * FiltrageParContenu_,
-* FiltrageParLocalisation_,
 * FiltrageParPériode_,
+* FiltrageParLocalisation_,
 * FiltrageParRechercheSauvegardée_,
-* FiltrageParCollection.
+* FiltrageParCollection_.
 
-**NOTE**: D'un point de vue technique les différents critères de Filtrage_
+
+* *NOTE : D'un point de vue technique les différents critères de Filtrage_
 constituent un point fort de la PlateformeUshahidi_ mais ces différents
 critères sont peu accessibles pour un Internaute_. C'est le cas en
 particulier du FiltrageParCatégories_ qui mériterait d'être accessible
-dans le PanneauGauche à côté du FiltrageParEnquêtes_.  
+dans le PanneauGauche à côté du FiltrageParEnquêtes_.*
 
 ___
-FormulaireDeFiltrage
+### FormulaireDeFiltrage
 ___
 
-Le FormulaireDeFiltrage permettant de réaliser toutess le opération de Filtrage_.
+Le FormulaireDeFiltrage_ permet de réaliser toutes les opérations de Filtrage_ sauf le FiltrageParCollection_. Ce formulaire est disponible simplement via la barre de recherche en haut de l'écran. Une partie du formulaire est présentée dans l'image ci-dessous.
 
-Le FormulaireDeFiltrage_ 
-regroupe tous les critères sauf le FiltrageParCollection_.
-Conceptuellement les différents critères de filtrage sont les suivants :
+* *NOTE : le formulaire de filtrage peut faire la taille de plusieurs écrans et seul un Internaute_ motivé risque de prendre le temps de sélectionner les différents critères, d'autant que certains critères comme le FiltrageParCatégories_ ne font pas références à des concepts très visibles dans l'interface. L'utilisation du FormulaireDeFiltrage_ est donc peut être dédiée à certains type d'Utilisateur_s.*
+
+[![Image](images/ui/FormulaireDeFiltrage_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FormulaireDeFiltrage_.png)
+
 
 ___
+### RechercheSauvegardée
+___
+
+Une recherche effectuée avec le FormulaireDeFiltrage_ peut être sauvegardée grâce au bouton `Sauvegarder la recherche`. Cette possibilité n'est pas offerte aux Internaute_s qui ne peuvent ni créer des RechercheSauvegardée_s, ni y accéder.
+
+* *NOTE 1 : Les Internaute_s ne peuvent pas sauver de recherche (ce qui a priori ne constitute pas un problème particulier) mais hélas ils ne peuvent pas utiliser une RechercheSauvegardée_ non plus. Cela limite donc ce mécanisme d'interaction aux seuls Utilisateur_s du site.* 
+
+
+* *NOTE 2 : Les RechercheSauvegardée_s semblent avoir été introduites dans Ushahidi_ pour faciliter la gestion des Publication_s avec des recherches prédéfinies comme pas exemple `Published posts`, `Unknown posts` ou `My posts` (voir l'image ci-dessus).*
+
+____
 #### FiltrageParEnquêtes
 
 * **cas général**: Filtrage_
 
-* Filtrage_ via les Enquêtes associées aux Publications.
-Le FiltrageParEnquêtes_ est d'accès immédiat via le PanneauGaucheDeCarte_
-mais aussi dans le FormulaireDeRecherche.
+* Filtrage_ via les Enquêtes associées aux Publications. Le FiltrageParEnquêtes_ est d'accès immédiat via le PanneauGaucheDeCarte_ mais aussi dans le FormulaireDeFiltrage_.
 
-**NOTE** : Du point de vue de l'interface c'est le seul Filtrage_ d'accès immédiat
-pour un Internaute_ car  il se situe dans le 
-PanneauGaucheDeCarte_ (uniquement disponible dans la VueCarte). 
+[![Image](images/ui/FiltrageParEnquêtes_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParEnquêtes_.png)
 
+* *NOTE 1 : Du point de vue de l'interface c'est le seul Filtrage_ d'accès immédiat pour un Internaute_ car  il se situe dans le PanneauGaucheDeCarte_ (mais uniquement disponible dans la VueCarte). Pour les Internaute_s la répartition des Publication_s en Enquête_s sont donc probablement le seul moyen efficace de structuration des données. Les autres moyens, tels que les Catégorie_s ou les Collection_s sont intéressants, mais peu accessibles.* 
+
+
+* *NOTE 2 : Au vue de l'interface qui liste toutes les Enquête_s le nombre d'Enquêtes devraient rester relativement limités, au moins si le FiltrageParEnquêtes_ est l'option privilégiée (il n 'y en pas réellement d'autres). Une quinzaine d'enquête pourrait être un maximum. (TODO: vérifier si un mécanisme est prévu avec un grand nombre d'Enquête_s).*
+
+
+* *NOTE 3 : ATTENTION ! Les Enquête_s apparaissent dans l'ordre de leur création. Par exemple dans l'image ci-dessus l'administrateur a créé les enquêtes dans l'ordre suivant (volontairement ou non) :
+ 
+      Faune
+      Pollution
+      Solidarité
+      ...
+  
+  *En l'absence de mécanismes appropriés il peut être tentant d'utiliser les noms d'Enquête_s pour représenter deux dimensions comme ci-dessous :*
+
+        Thème : Faune
+        Thème : Pollution
+        Thème : Solidarité
+        Projet : Mayante
+        Projet : Minoris
+
+  *Sachant qu'il est impossible de réordonner les enquêtes la création de nouveaux thèmes ou de projets (toujours en fin de liste) risque de rendre l'interface de plus en plus confuse. A ce jour le seul moyen de palier ce problème et de réorganiser les Enquête_s est de recommencer le site...*
+
+____
 #### FiltrageParSources
 
 * **cas général**: Filtrage_
 
-Filtrage via la Source_ des Publications.
-Le FiltrageParEnquetes_ est d'accès immédiat via le PanneauGaucheDeCarte_
-mais aussi dans le PanneauDeRecherche.
+Filtrage via la Source_ des Publications. Le FiltrageParSources_ est d'accès immédiat via le PanneauGaucheDeCarte_
+mais aussi dans le FormulaireDeFiltrage_.
 
-**NOTE** :
-    Pas nécessairement utiles
+[![Image](images/ui/FiltrageParSources_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParSources_.png)
 
+* *NOTE : Pas nécessairement utile. Quel est l'intérêt pour un internaute de savoir quel moyen de communication a été utilisé par un autre internaute pour faire sa soumission ? Peu utile mais très visible dans l'interface* 
+
+____
 #### FiltrageParCatégories
 
 * **cas général**: Filtrage_
 
 Filtrage via les Categories associées aux Publications.
-Accessible uniquement via le PanneauDeRecherche.
+Accessible uniquement via le FormulaireDeFiltrage.
 
 **NOTE**: Les Catégorie_s sont très peu visible dans l'interface.
 En particulier elles n'apparaissent pas dans le XXX
 
 [![Image](images/ui/FiltrageParCatégories_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParCatégories_.png)
 
+____
 #### FiltrageParContenu
 
 * **cas général**: Filtrage_
 
 Filtrage portant sur le contenu des ChampTexte_s de chaque publication.
 
+____
 #### FiltrageParPériode
 
 * **cas général**: Filtrage_
 
 [![Image](images/ui/FiltrageParPériode_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParPériode_.png)
 
-### RechercheSauvegardée
-* **doc**: [voir]([doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/7.-analysing-data-on-your-deployment/7.1-saved-searches))
-* **url carte**: https://cartong-test1.ushahidi.io/savedsearches/15/map
-* **url données**: https://cartong-test1.ushahidi.io/savedsearches/15/data
+
+____
+#### FiltrageParLocalisation
+
+* **cas général**: Filtrage_
+
+[![Image](images/ui/FiltrageParLocalisation_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParLocalisation_.png)
+
+----
+#### FiltrageParRechercheSauvegardée
+
+* **cas général**: Filtrage_
+* **exemple d'url carte**: https://cartong-test1.ushahidi.io/savedsearches/15/map
+* **exemple d'url données**: https://cartong-test1.ushahidi.io/savedsearches/15/data
+
+Filtrage permettant de réutiliser une RechercheSauvegardée_ précédemment en la sélectionnant dans le FormulaireDeFiltrage_. L'image ci-dessous présente un extrait correspondant à ce critère.
+
+[![Image](images/ui/FiltrageParRechercheSauvegardée_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/FiltrageParRechercheSauvegardée_.png)
+
+Lorsqu'une RechercheSauvegardée_ est sélectionnée la VueCarte_ passe en ModeCarteDeRechercheSauvegardée_ (voir les ModeCarte_s).
+
+* *NOTE 1 : Conceptuellement le FiltrageParRechercheSauvegardée_ est intéressante mais les RechercheSauvegardée_s sont peu accessibles, leur sélection étant "noyées" au milieu du FormulaireDeFiltrage_. Par ailleurs les Internaute_s n'ont pas accès aux RechercheSauvegardée_s ce qui rend ce mécanisme peu aisé pour la navigation dans la VueCarte_ par exemple.
+
+
+* *NOTE 2 : Le FiltrageParRechercheSauvegardée_ est disponible via une URL directe, même pour les Internautes. Mais cette possibilité n'est pas adaptée à une navigation dans le site car toutes les URLs ouvrent une nouvelle fenêtre.*
+
+----
+#### FiltrageParCollection
+
+* **cas général**: Filtrage_
+
+Filtrage permettant de ne sélectionner que les Publication_s appartenant à une Collection_.  Conceptuellement le FiltrageParCollection_ est bien une forme de Filtrage_ (restriction des Publication_s visibles). D'un point de vue de l'interface il n'existe cependant pas de critère "Collection" dans le FormulaireDeFiltrage_. Le bouton "Collection" permet d'afficher les Collection_s existantes, puis une fois une Collection_ sélectionnée, de rentrer dans le mode ModeCarteDeCollection_ (voir ModeCarte_).
+
+
+
 

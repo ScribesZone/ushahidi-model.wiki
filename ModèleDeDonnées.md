@@ -1,4 +1,3 @@
-# Glossaire
 
 ___
 ### Enquête
@@ -27,7 +26,7 @@ il y aura autant de Point_s dans la VueCarte_, chaque Point_ menant à
 la même Publication.
 
 ___
-#### PublicationNonStructurée 
+#### PublicationNonStructurée
 
 * `PublicationNonStructurée < Publication`
 * **en**: UnknownPost
