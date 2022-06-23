@@ -2,7 +2,7 @@
 
 `TODO: expliquer le diagramme de classes.`
 
-[![Image](images/diagrams/Donnees)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/Donnees.png)
+[![Image](images/diagrams/Donnees.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/Donnees.png)
 
 
 
