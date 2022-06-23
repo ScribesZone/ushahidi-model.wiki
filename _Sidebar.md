@@ -1,4 +1,5 @@
 # [Contexte](Contexte)
-# [Modèle de données](ModèleDeDonnées.md)
-# [Modèle d'interface](ModèleDInterface.md)
-# [Modèle de collaboration](ModèleDeCollaboration.md)
+# [Modèle de données](ModèleDeDonnées)
+# [Modèle d'interface](ModèleDInterface)
+# [Modèle de collaboration](ModèleDeCollaboration)
+
