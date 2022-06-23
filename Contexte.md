@@ -1,5 +1,6 @@
-Contexte
-========
+# Contexte
+
+## Glossaire
 
 ___
 ### Ushahidi
@@ -7,10 +8,10 @@ ___
 
 * **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/about-ushahidi)
 
-Terme Ushahidi_ est utilisé pour dénoter à la fois 
+Terme utilisé pour dénoter à la fois 
 * (1) la CompagnieUshadidi_,
 * (2) la PlateformeUshahidi_, 
-* (3) l'HébergeurHushadihi_.
+* (3) l'HébergeurUshadihi_.
 
 ___
 ### CompagnieUshadidi
@@ -39,8 +40,9 @@ ___
 ---
 
 * **en**: UshahidiService
+* **doc**: [voir](https://www-backend.ushahidi.com/pricing)
 
-Service payant permettant d'héberger un ou plusieurs DéploiementsUshahidi_.
+Service payant permettant d'héberger un ou plusieurs Déploiement_s.
 
 ---
 ### Déploiement

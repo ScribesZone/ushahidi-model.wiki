@@ -1,5 +1,8 @@
+# Glossaire
 
+___
 ### Enquête
+___
 
 * **en**: Survey
 * **synonyme**: Sondage
@@ -7,59 +10,80 @@
 
 Collection de [Publication](#Publication). Structure de [Champs](#Champ)
 
+___
 ### Publication 
+___
 
 * **en**: Post
 * **synonyme** Réponse
-* 
-* 
-    url: https://globalpause.ushahidi.io/posts/562
-    tasks: Task*  ?    // regquired or not, to create workflow
-    https://cartong-test1.ushahidi.io/posts/50    (DataView)
-    https://cartong-test1.ushahidi.io/posts/50/edit
-    creationURL: URL   // direct url to be given to someone else
+* **url visualisation**: https://cartong-test1.ushahidi.io/posts/50
+* **url d'édition**: https://cartong-test1.ushahidi.io/posts/50/edit
 
-### UnkownPost 
-    < Post
+Une Publication_ peut être localisée ou non. Cela dépend du ou des
+ChampLocalisation_ renseigné dans le formulaire. Si aucun ChampLocalisation_
+n'est associé à l'Enquête_ la Publication_ ne sera pas présente sur la 
+VueCarte_. Si plusieurs ChampLocalisation_s sont déclarés/renseignés
+il y aura autant de Point_s dans la VueCarte_, chaque Point_ menant à
+la même Publication.
 
-### StructuredPost < Post
+___
+#### PublicationNonStructurée 
 
-### Champ (en: Field)
+* `PublicationNonStructurée < Publication`
+* **en**: UnknownPost
 
-Un champ peut être optionel ou obligatoire
-Rendre 
-[doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys#3.3.1.1-fields)
+___
+#### PublicationStructurée
+* `PublicationNonStructurée < Publication`
+* **en**: StructuredPos
 
+
+___
+### Champ
+___
+* **doc**: [voir]([doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys#3.3.1.1-fields)
+)
+* Un Champ_ peut être optionel ou obligatoire.
+
+___
 #### ChampTexteCourt
     
+___
+### Tâche
+___
 
-### Task (fr:Tâche)
-    [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys#3.3.1.2-tasks)
+* **en**: Task    
+* **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys#3.3.1.2-tasks)
 
+___
+### Source
+___
 
-### DataSource
-    [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.4-data-sources)
-    Web, SMS, Twitter, Email
+* **en**: DataSource
+* **doc**: [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.4-data-sources)
 
-### Publication
+* Web, 
+* SMS, 
+* Twitter, 
+* Email
 
-is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+___
+### Catégorie
+___
 
-### Champ
+* `**en**: Category`
+* **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.5-categories)
 
-[Publication](#Publication) [Utilisateur](ModeleDeCollaboration#Utilisateur) is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+Etiquettes ("tags") pouvant être associées à une Publication_, soit par
+un Internaute_ soit par un Utilisateur_ avec un rôle spécifique (TODO: à vérifier).
+Les Catégorie_s sont hiérarchiques. Par exemple le doc: Categories are a way of grouping your posts based on their content within a Survey.
+add certain categories to some surveys, but not others.
 
-### Category
-    Etiquettes ("tags") pouvant être associée à une Publication, soit par
-    un Internaute_ soit par un Utilisateur_ avec un rôle spécifique (TODO: à vérifier).
-    Les catégories sont hiérarchiques. Par exemple le doc: Categories are a way of grouping your posts based on their content within a Survey.
-    add certain categories to some surveys, but not others.
-    [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.5-categories)
-    url: https://cartong-test1.ushahidi.io/settings/categories
-    https://cartong-test1.ushahidi.io/settings/categories/1
-
+___
 ### Collection
+___
 
-* [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/7.-analysing-data-on-your-deployment/7.2-collections)
-* url vue carte: https://cartong-test1.ushahidi.io/collections/18/map
-* url vue données: https://cartong-test1.ushahidi.io/collections/18/data
+* **en**: Collection
+* **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/7.-analysing-data-on-your-deployment/7.2-collections)
+* **url vue carte**: https://cartong-test1.ushahidi.io/collections/18/map
+* **url vue données**: https://cartong-test1.ushahidi.io/collections/18/data
