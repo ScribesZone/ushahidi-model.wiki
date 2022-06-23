@@ -1,5 +1,8 @@
 # Glossary
-Liste des termes ushuadi par ordre alphabétique: 
+
+Liste des termes ushuadi par ordre alphabétique:
+
+
 [Category_](ModèleDeDonnées#Category)
 [Champ (en: Field)_](ModèleDeDonnées#Champ (en: Field))
 [Champ_](ModèleDeDonnées#Champ)
