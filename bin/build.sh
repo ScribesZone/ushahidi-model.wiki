@@ -36,6 +36,7 @@ function create_sidebar() {
     create_term_in_package ModèleDeDonnées
     create_term_in_package ModèleDInterface
     create_term_in_package ModèleDeCollaboration
+    create_term_in_package ModèleDInternationalisation
 }
 
 create_footer

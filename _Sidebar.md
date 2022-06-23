@@ -54,3 +54,5 @@
 * [Utilisateur_](ModèleDeCollaboration#Utilisateur)
 * [Rôle_](ModèleDeCollaboration#Rôle)
 * [Notification_](ModèleDeCollaboration#Notification)
+# [ModèleDInternationalisation](ModèleDInternationalisation)
+
