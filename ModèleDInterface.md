@@ -30,7 +30,7 @@ accessibles au click.
 ___
 ### Point
 
-Représentation graphique d'une Publication_ dans la [VueCarte_](#VueCarte_).
+Représentation graphique d'une Publication_ dans la [VueCarte_](#VueCarte).
 Un seul symbole est utilisé. Il n'existe aucun moyen de paramétrisation
 si ce n'est la couleur du Point_ qui est déterminée par l'Enquête 
 associée à la Publication_ représentant le Point_. La légende des
