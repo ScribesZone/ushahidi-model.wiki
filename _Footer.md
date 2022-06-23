@@ -1,15 +1,13 @@
-# Glossary
+# Glossaire
 
 Liste des termes ushuadi par ordre alphabétique:
 
 
-[Category_](ModèleDeDonnées#Category)
-[Champ (en: Field)_](ModèleDeDonnées#Champ (en: Field))
+[Catégorie_](ModèleDeDonnées#Catégorie)
 [Champ_](ModèleDeDonnées#Champ)
 [ChampTexteCourt_](ModèleDeDonnées#ChampTexteCourt)
 [Collection_](ModèleDeDonnées#Collection)
 [CompagnieUshadidi_](Contexte#CompagnieUshadidi)
-[DataSource_](ModèleDeDonnées#DataSource)
 [Déploiement_](Contexte#Déploiement)
 [Enquête_](ModèleDeDonnées#Enquête)
 [Filtrage_](ModèleDInterface#Filtrage)
@@ -28,12 +26,12 @@ Liste des termes ushuadi par ordre alphabétique:
 [PlateformeUshahidi_](Contexte#PlateformeUshahidi)
 [Point_](ModèleDInterface#Point)
 [Publication _](ModèleDeDonnées#Publication )
-[Publication_](ModèleDeDonnées#Publication)
+[PublicationNonStructurée _](ModèleDeDonnées#PublicationNonStructurée )
+[PublicationStructurée_](ModèleDeDonnées#PublicationStructurée)
 [RechercheSauvegardée_](ModèleDInterface#RechercheSauvegardée)
 [Rôle_](ModèleDeCollaboration#Rôle)
-[StructuredPost < Post_](ModèleDeDonnées#StructuredPost < Post)
-[Task (fr:Tâche)_](ModèleDeDonnées#Task (fr:Tâche))
-[UnkownPost _](ModèleDeDonnées#UnkownPost )
+[Source_](ModèleDeDonnées#Source)
+[Tâche_](ModèleDeDonnées#Tâche)
 [Ushahidi_](Contexte#Ushahidi)
 [Utilisateur_](ModèleDeCollaboration#Utilisateur)
 [VueActivités_](ModèleDInterface#VueActivités)
