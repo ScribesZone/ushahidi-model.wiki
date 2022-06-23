@@ -17,7 +17,7 @@ Liste des termes ushuadi par ordre alphabétique:
 [FiltrageParPériode_](ModèleDInterface#FiltrageParPériode)
 [FiltrageParSources_](ModèleDInterface#FiltrageParSources)
 [FormulairesDeSoumissions__](ModèleDInterface#FormulairesDeSoumissions_)
-[HébergeurHushadihi_](Contexte#HébergeurHushadihi)
+[HébergeurUshahidi_](Contexte#HébergeurUshahidi)
 [InterfaceUtilisateur__](ModèleDInterface#InterfaceUtilisateur_)
 [Internaute_](ModèleDeCollaboration#Internaute)
 [MétadonnéesDePublication__](ModèleDInterface#MétadonnéesDePublication_)

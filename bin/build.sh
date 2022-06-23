@@ -22,7 +22,6 @@ function create_footer() {
 
 function create_term_in_package() {
     PACKAGE=$1
-    cat $SIDEBAR_PRELUDE >> $SIDEBAR
     echo "# [$PACKAGE]($PACKAGE)" >> $SIDEBAR
     echo "" >> $SIDEBAR
     egrep '^###' $PACKAGE.md /dev/null \
@@ -32,7 +31,7 @@ function create_term_in_package() {
 
 function create_sidebar() {
     echo "Création de $SIDEBAR"
-    echo >$SIDEBAR
+    cat $SIDEBAR_PRELUDE >> $SIDEBAR
     create_term_in_package Contexte
     create_term_in_package ModèleDeDonnées
     create_term_in_package ModèleDInterface
