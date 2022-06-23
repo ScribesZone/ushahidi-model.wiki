@@ -1,6 +1,6 @@
 # [Contexte](Contexte)
 * [Ushahidi_](Contexte#Ushahidi)
-* [CompagnieUshahidi_](Contexte#CompagnieUshahidi)
+* [CompagnieUshahidi_](Contexte#CompagnieUshadidi)
 # [ModèleDeDonnées](ModèleDeDonnées)
 # [ModèleDInterface](ModèleDInterface)
 # [ModèleDeCollaboration](ModèleDeCollaboration)
