@@ -94,7 +94,7 @@ suivi du Titre_ et de la Description_ de la Collection_ . Un bouton
 permet de revenir au ModeCarteGénérale_.
 
 ____
-#### ModeCarteDeRechercheSauvergardée < ModeCarte
+#### ModeCarteDeRechercheSauvergardée
 
 * **cas général**: ModeCarte_
 
