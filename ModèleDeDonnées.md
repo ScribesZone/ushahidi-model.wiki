@@ -1,3 +1,10 @@
+**Ce site est en cours de construction !**
+
+`TODO: expliquer le diagramme de classes.`
+
+[![Image](images/diagrams/ModèleDeDonnèes_ModèleDeClasses.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeDonnèes_ModèleDeClasses.pngg)
+
+
 
 ___
 ### Enquête
@@ -54,17 +61,6 @@ ___
 * **en**: Task    
 * **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.3-surveys#3.3.1.2-tasks)
 
-___
-### Source
-___
-
-* **en**: DataSource
-* **doc**: [doc](https://docs.ushahidi.com/ushahidi-platform-user-manual/3.-configuring-your-deployment/3.4-data-sources)
-
-* Web, 
-* SMS, 
-* Twitter, 
-* Email
 
 ___
 ### Catégorie
@@ -83,6 +79,16 @@ ___
 ___
 
 * **en**: Collection
-* **doc**: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/7.-analysing-data-on-your-deployment/7.2-collections)
 * **url vue carte**: https://cartong-test1.ushahidi.io/collections/18/map
 * **url vue données**: https://cartong-test1.ushahidi.io/collections/18/data
+
+
+___
+### Source
+___
+
+* Web, 
+* SMS, 
+* Twitter, 
+* Email
+

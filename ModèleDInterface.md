@@ -91,11 +91,11 @@ click sur une PublicationRésumée_ à gauche (ou dans la VueCarte_) affiche à 
 
 [![Image](images/ui/VueDonnées_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/VueDonnées_.png)
 
-*NOTE 1: Contrairement au nom de la vue "Données" im ne s'agit pas d'une vision tabulaire par exemple des données enregistrée, mais bel et bien d'un rendu style blog.
+*NOTE 1 : Contrairement au nom de la vue "Données" im ne s'agit pas d'une vision tabulaire par exemple des données enregistrée, mais bel et bien d'un rendu style blog.
 
-*NOTE 2: Cette vue n'est pas très pertinente si peu d'informations sont associés à la plupart des Publication_s. Ce peut être le cas lorsque la PlateformeUshahidi_ est utilisée pour visualiser principalement des points.* 
+*NOTE 2 : Cette vue n'est pas très pertinente si peu d'informations sont associés à la plupart des Publication_s. Ce peut être le cas lorsque la PlateformeUshahidi_ est utilisée pour visualiser principalement des points.* 
 
-*NOTE 3: Cette vue n'est pas très pertinente non plus dans le cas de sites relativement "statiques", c'est dans dire dans le cas où des informations sont entrées à un moment donné pour peupler la VueCarte_ mais n'évoluent plus vraiment par la suite. L'affichage par ordre de création n'a probablement aucun sens et la vue sera inutilisable. Si au contraire la carte évolue avec des Publication_s plus où moins régulière cette vue "blog" sera tout à fait pertinente. Il n'est pas possible de cacher le bouton  "Données".*
+*NOTE 3 : Cette vue n'est pas très pertinente non plus dans le cas de sites relativement "statiques", c'est dans dire dans le cas où des informations sont entrées à un moment donné pour peupler la VueCarte_ mais n'évoluent plus vraiment par la suite. L'affichage par ordre de création n'a probablement aucun sens et la vue sera inutilisable. Si au contraire la carte évolue avec des Publication_s plus où moins régulière cette vue "blog" sera tout à fait pertinente. Il n'est pas possible de cacher le bouton  "Données".*
 
 ___
 ### PublicationRésumée
