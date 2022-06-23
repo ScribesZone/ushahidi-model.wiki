@@ -3,20 +3,22 @@ Interface Homme-Machine
 
 ___
 ### Interface
+___
 
-Interface web se décomposant en 3 vues: la VueCarte_, la VueDonnées_,
-la Vue
-
-D'un point de vue interface il s'agit d'une carte 
-    [[doc]()XXX]
-    [[exemple](https://globalpause.ushahidi.io)]
+Interface web se décomposant en 4 vues: 
+* (1) la VueCarte_, 
+* (2) la VueDonnées_, 
+* (3) la VueActivités_,
+* (4) la VueAdmin_ (pour les administrateurs). 
 
 ___
 ### VueCarte
+___
 
 * en: MapView
 * doc: [voir](https://docs.ushahidi.com/ushahidi-platform-user-manual/5.-modes-for-visualizing-and-managing-data-on-your-deployment/5.1-map-mode)
 * url: https://cartong-test1.ushahidi.io/views/map
+
 
 Vue montrant des Points_ sur un fond de carte OSM (quelques paramétres
 pour le choix du fond de carte). ATTENTION: Ushahidi ne permet de montrer que
@@ -29,8 +31,9 @@ accessibles au click.
 
 ___
 ### Point
+___
 
-Représentation graphique d'une Publication_ dans la [VueCarte_](#VueCarte).
+Représentation graphique d'une Publication_ dans la [VueCarte_](ModèleDInterface#VueCarte).
 Un seul symbole est utilisé. Il n'existe aucun moyen de paramétrisation
 si ce n'est la couleur du Point_ qui est déterminée par l'Enquête 
 associée à la Publication_ représentant le Point_. La légende des
