@@ -1,10 +1,4 @@
 # [Contexte](Contexte)
-* [Ushahidi_](Contexte#Ushahidi)
-* [CompagnieUshadidi_](Contexte#CompagnieUshadidi)
-* [PlateformeUshahidi_](Contexte#PlateformeUshahidi)
-* [HébergeurHushadihi_](Contexte#HébergeurHushadihi)
-* [Déploiement_](Contexte#Déploiement)
 # [ModèleDeDonnées](ModèleDeDonnées)
 # [ModèleDInterface](ModèleDInterface)
 # [ModèleDeCollaboration](ModèleDeCollaboration)
-
