@@ -19,7 +19,7 @@ Liste des termes ushuadi par ordre alphabétique:
 [HébergeurHushadihi_](Contexte#HébergeurHushadihi)
 [Interface_](ModèleDInterface#Interface)
 [ModeCarteDeCollection_](ModèleDInterface#ModeCarteDeCollection)
-[ModeCarteDeRechercheSauvergardée < ModeCarte_](ModèleDInterface#ModeCarteDeRechercheSauvergardée < ModeCarte)
+[ModeCarteDeRechercheSauvergardée_](ModèleDInterface#ModeCarteDeRechercheSauvergardée)
 [ModeCarteGénérale_](ModèleDInterface#ModeCarteGénérale)
 [ModeCarte_](ModèleDInterface#ModeCarte)
 [Notification_](ModèleDeCollaboration#Notification)

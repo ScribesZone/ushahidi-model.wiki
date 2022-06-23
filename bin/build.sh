@@ -6,21 +6,23 @@
 
 
 FOOTER="_Footer.md"
+FOOTER_PRELUDE="bin/footer-prelude.md"
+
 SIDEBAR="_Sidebar.md"
+SIDEBAR_PRELUDE="bin/sidebar-prelude.md"
 
 function create_footer() {
     echo "Création de $FOOTER"
-    cat bin/footer-prelude.md > $FOOTER
+    cat $FOOTER_PRELUDE > $FOOTER
     egrep '^###' *.md \
         | sed -e 's/\(.*\) *\.md:#* \(.*\)/[\2_](\1#\2)/' \
         | sort \
         >> $FOOTER
 }
 
-
 function create_term_in_package() {
     PACKAGE=$1
-    echo "" >> $SIDEBAR
+    cat $SIDEBAR_PRELUDE >> $SIDEBAR
     echo "# [$PACKAGE]($PACKAGE)" >> $SIDEBAR
     echo "" >> $SIDEBAR
     egrep '^###' $PACKAGE.md /dev/null \

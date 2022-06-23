@@ -1,3 +1,5 @@
+# Introduction
+
 Bienvenue sur le glossaire d'Ushahidi_ par les modèles. 
 
 **Ce site est en construction !**

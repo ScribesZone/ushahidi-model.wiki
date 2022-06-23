@@ -1,4 +1,7 @@
 
+# [Introduction](Home)
+
+
 
 # [Contexte](Contexte)
 
@@ -7,6 +10,9 @@
 * [PlateformeUshahidi_](Contexte#PlateformeUshahidi)
 * [HébergeurHushadihi_](Contexte#HébergeurHushadihi)
 * [Déploiement_](Contexte#Déploiement)
+# [Introduction](Home)
+
+
 
 # [ModèleDeDonnées](ModèleDeDonnées)
 
@@ -20,6 +26,9 @@
 * [Source_](ModèleDeDonnées#Source)
 * [Catégorie_](ModèleDeDonnées#Catégorie)
 * [Collection_](ModèleDeDonnées#Collection)
+# [Introduction](Home)
+
+
 
 # [ModèleDInterface](ModèleDInterface)
 
@@ -30,7 +39,7 @@
 * [ModeCarte_](ModèleDInterface#ModeCarte)
 * [ModeCarteGénérale_](ModèleDInterface#ModeCarteGénérale)
 * [ModeCarteDeCollection_](ModèleDInterface#ModeCarteDeCollection)
-* [ModeCarteDeRechercheSauvergardée < ModeCarte_](ModèleDInterface#ModeCarteDeRechercheSauvergardée < ModeCarte)
+* [ModeCarteDeRechercheSauvergardée_](ModèleDInterface#ModeCarteDeRechercheSauvergardée)
 * [VueDonnées_](ModèleDInterface#VueDonnées)
 * [Filtrage_](ModèleDInterface#Filtrage)
 * [FiltrageParEnquêtes_](ModèleDInterface#FiltrageParEnquêtes)
@@ -40,6 +49,9 @@
 * [FiltrageParPériode_](ModèleDInterface#FiltrageParPériode)
 * [RechercheSauvegardée_](ModèleDInterface#RechercheSauvegardée)
 * [VueActivités_](ModèleDInterface#VueActivités)
+# [Introduction](Home)
+
+
 
 # [ModèleDeCollaboration](ModèleDeCollaboration)
 
