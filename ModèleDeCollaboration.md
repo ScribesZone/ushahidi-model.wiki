@@ -2,8 +2,9 @@
 
 `TODO: expliquer le diagramme de classes.`
 
-
 [![Image](images/diagrams/ModèleDeCollaboration.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/diagrams/ModèleDeCollaboration.png)
+
+[![Image](images/ui/VueCarte_.png)](https://raw.githubusercontent.com/wiki/ScribesZone/ushahidi-model/images/ui/VueCarte_.png)
 
 ___
 ### Internaute
@@ -17,7 +18,7 @@ ___
 ### Utilisateur
 ___
 
-Un Utilisateur_ a un et un seul Rôle_.
+Un Utilisateur_ a un et un seul Rôle_ qui détermine les actions qu'il peut réaliser.
 
 
 ___
